@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/for_magnify/static/css/main.055a22f2.css",
+    "main.js": "/for_magnify/static/js/main.24a43eab.js",
+    "static/media/work.jpg": "/for_magnify/static/media/work.b283efebd966ab1fe0e1.jpg",
+    "index.html": "/for_magnify/index.html",
+    "main.055a22f2.css.map": "/for_magnify/static/css/main.055a22f2.css.map",
+    "main.24a43eab.js.map": "/for_magnify/static/js/main.24a43eab.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.055a22f2.css",
+    "static/js/main.24a43eab.js"
+  ]
+}
