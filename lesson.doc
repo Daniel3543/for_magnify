@@ -1,0 +1,17 @@
+npm install react-image-magnify > Երբ Սա Լինի Սխալ;
+
+npm install react-image-magnify --legacy-peer-deps
+npm install react-image-magnify --force
+
+Երբ Ցանկանում ենք Իրական Պրոեկտի Վրա Տեղադրել,
+Սկզբից Գրում ենք Տեռմինալում,
+
+npm uninstall react-image-magnify --legacy-peer-deps
+npm uninstall react-image-magnify --force
+
+npm install
+
+npm install react-image-magnify --legacy-peer-deps
+npm install react-image-magnify --force
+
+
